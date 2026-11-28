@@ -5,7 +5,7 @@ import pandas as pd
 
 
 def load_your_cleaned_volatility_data_already_create() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_month_map = {"Mar": 3, "Jun": 6, "Sep": 9, "Dec": 12}

@@ -120,7 +120,7 @@ def notebook_step_009() -> None:
 
 
 def load_and_clean_the_dataset_2() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_month_map = {"Mar": 3, "Jun": 6, "Sep": 9, "Dec": 12}
@@ -165,7 +165,7 @@ def we_ll_model_deaths_as_trend_regression_on_births() -> None:
 
 
 def load_and_clean_the_dataset_3() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_month_map = {"Mar": 3, "Jun": 6, "Sep": 9, "Dec": 12}
@@ -194,7 +194,7 @@ def load_and_clean_the_dataset_3() -> None:
 
 
 def load_and_clean_the_dataset_4() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_month_map = {"Mar": 3, "Jun": 6, "Sep": 9, "Dec": 12}
@@ -211,7 +211,7 @@ def load_and_clean_the_dataset_4() -> None:
 
 
 def load_and_clean_the_dataset_5() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_month_map = {"Mar": 3, "Jun": 6, "Sep": 9, "Dec": 12}
