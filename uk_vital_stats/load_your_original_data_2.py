@@ -6,7 +6,7 @@ import ruptures as rpt
 
 
 def load_your_original_data_2() -> None:
-    file_name = "/content/Uk marriage data-unique - Sheet1.csv"
+    file_name = "data/Uk marriage data-unique - Sheet1.csv"
     df = pd.read_csv(file_name)
     df["Year"] = df["Year"].ffill()
     quarter_to_month = {"Mar": "01", "Jun": "04", "Sep": "07", "Dec": "10"}
